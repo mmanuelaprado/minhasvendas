@@ -1,0 +1,6 @@
+{
+  "name": "Aureon Gestão Financeira & Estoque",
+  "description": "Sistema empresarial de controle financeiro, vendas, parcelas, estoque, compras, despesas e relatórios gerenciais.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
